@@ -1,0 +1,16 @@
+torch
+transformers
+sentencepiece
+sacremoses
+accelerate
+datasets
+huggingface_hub
+sacrebleu
+scipy
+numpy
+pandas
+matplotlib
+tqdm
+streamlit
+ipykernel
+nbconvert
